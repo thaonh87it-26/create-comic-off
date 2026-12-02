@@ -1,0 +1,1 @@
+Tuỳ chọn: bỏ file PatrickHand-Regular.ttf vào thư mục này (tải miễn phí từ Google Fonts) để chữ trong bóng thoại có kiểu chữ truyện tranh. Nếu không có, ứng dụng dùng font hệ thống (Comic Sans MS / cursive), vẫn hiển thị đủ tiếng Việt.
